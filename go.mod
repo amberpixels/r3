@@ -3,7 +3,7 @@ module github.com/amberpixels/r3
 go 1.26.0
 
 require (
-	github.com/amberpixels/k1 v0.3.0
+	github.com/amberpixels/k1 v0.4.0
 	github.com/d3rty/json v0.0.2
 	github.com/expectto/be v1.0.0-rc.10
 	github.com/go-pg/pg/v10 v10.15.1
